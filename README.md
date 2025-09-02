@@ -5,18 +5,16 @@ A Next.js application that validates phone numbers using Twilio and email addres
 ## Screenshots
 
 ### Main Interface
-![Main Application Interface](https://via.placeholder.com/800x600/f8fafc/475569?text=Phone+%26+Email+Validator+UI)
-*Upload CSV files and view validation results - Replace with actual screenshot*
+![Main Application Interface](https://github.com/baileybrent/twilio-phone-validator/blob/master/public/main.png)
+*Upload CSV files and view validation results*
 
 ### Settings Dialog  
-![Settings Configuration](https://via.placeholder.com/600x400/f8fafc/475569?text=API+Settings+Dialog)
-*Configure API credentials through the UI - Replace with actual screenshot*
+![Settings Configuration](https://github.com/baileybrent/twilio-phone-validator/blob/master/public/settings.png)
+*Configure API credentials through the UI*
 
 ### Validation Results
-![Validation Results Table](https://via.placeholder.com/800x500/f8fafc/475569?text=Validation+Results+Table)
-*Detailed validation results with export functionality - Replace with actual screenshot*
-
-> **Note**: Replace placeholder images above with actual screenshots. See `docs/screenshots/README.md` for instructions.
+![Validation Results Table](https://github.com/baileybrent/twilio-phone-validator/blob/master/public/results.png)
+*Detailed validation results with export functionality*
 
 ## Features
 
